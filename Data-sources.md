@@ -1,0 +1,9 @@
+* NSF: [Academic institution profiles](https://ncsesdata.nsf.gov/profiles/), [**Survey of Earned Doctorates**](https://www.nsf.gov/statistics/srvydoctorates/) sex disparities (see SED's [tabulation engine](https://ncses.norc.org/NSFTabEngine/#WELCOME)), interesting outliers and growth patterns in [federally funded R&D expenditures](https://ncsesdata.nsf.gov/profiles/site?method=report&fice=2707&id=h3)
+
+* NCES: [IPEDS](https://nces.ed.gov/ipeds/) ([program-level IPEDS data coming soon](https://www.insidehighered.com/news/2019/03/22/white-house-executive-order-prods-colleges-free-speech-program-level-data-and-risk))
+
+* DOE: [College/University stats](https://www2.ed.gov/rschstat/catalog/colleges-universities.html)
+
+* Other federal agencies: [NIH report](https://report.nih.gov/), [Government agencies that collect data about academic institutions](https://www.usa.gov/federal-agencies/), this [kinda sketch paper](https://jamanetwork.com/journals/jama/fullarticle/2726973?guestAccessKey=192c8aa5-23b2-400f-87d1-1b5f39c1e6d3) about federal grant money
+
+* Other state and local agencies: [NYC Planning Labs](https://planninglabs.nyc/)
