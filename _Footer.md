@@ -1,3 +1,0 @@
-_While computers and their capacity for data analysis have improved significantly since [the introduction of computers into news work], journalists have found it challenging to move beyond their established epistemology. This is true of the CAR [computer-assisted reporting] tradition, one built on the belief that "data have no journalistic value on their own" and therefore journalists must work to find the story "hidden" in the data._ ([Big Data and Journalism](https://www.tandfonline.com/doi/abs/10.1080/21670811.2014.976418))
-
-_Design is not just what it looks like and feels like. Design is how it works._ (Steve Jobs)
