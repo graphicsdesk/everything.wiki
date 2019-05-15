@@ -1,4 +1,4 @@
-## Jason with random tidbits on our identity, our philosophy
+## Random tidbits on our identity, our philosophy
 
 We aren't alone. Almost every professional Graphics desk is struggling to define their role in the newsroom.
 
