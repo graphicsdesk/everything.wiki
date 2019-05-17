@@ -1,3 +1,5 @@
+Most of the data you'll find is from external sources like the federal and state government.
+
 * NSF: [Academic institution profiles](https://ncsesdata.nsf.gov/profiles/), [**Survey of Earned Doctorates**](https://www.nsf.gov/statistics/srvydoctorates/) sex disparities (see SED's [tabulation engine](https://ncses.norc.org/NSFTabEngine/#WELCOME)), interesting outliers and growth patterns in [federally funded R&D expenditures](https://ncsesdata.nsf.gov/profiles/site?method=report&fice=2707&id=h3)
 
 * NCES: [IPEDS](https://nces.ed.gov/ipeds/) ([program-level IPEDS data coming soon](https://www.insidehighered.com/news/2019/03/22/white-house-executive-order-prods-colleges-free-speech-program-level-data-and-risk))
