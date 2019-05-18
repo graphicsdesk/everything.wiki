@@ -22,6 +22,8 @@ ai2html-css
 .ai2html {
     -moz-osx-font-smoothing: grayscale;
     -webkit-font-smoothing: antialiased;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .g-Annotations#Text {
