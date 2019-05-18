@@ -19,7 +19,7 @@ ai2html-css
     font-weight: 500;
 }
 
-body {
+.ai2html {
     -moz-osx-font-smoothing: grayscale;
     -webkit-font-smoothing: antialiased;
 }
