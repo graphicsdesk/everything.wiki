@@ -4,8 +4,21 @@ Literally a bunch of random snippets right now.
 
 [How to set keyboard shortcut to run script in Illustrator](https://graphicdesign.stackexchange.com/a/63446)
 
-```
+```css
 ai2html-css
+
+@font-face {
+    font-family:  Whitney;
+    src: url('https://s3.amazonaws.com/spectator-fonts/WhitneyHTF-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: Whitney;
+    src: url('https://s3.amazonaws.com/spectator-fonts/WhitneyHTF-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+
 .g-Annotations#Text {
     text-shadow: 1px -1px 0 #fff, 1px 1px 0 #fff, -1px 1px 0 #fff, -1px -1px 0 #fff;
 }
