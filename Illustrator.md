@@ -19,6 +19,11 @@ ai2html-css
     font-weight: 500;
 }
 
+body {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+}
+
 .g-Annotations#Text {
     text-shadow: 1px -1px 0 #fff, 1px 1px 0 #fff, -1px 1px 0 #fff, -1px -1px 0 #fff;
 }
