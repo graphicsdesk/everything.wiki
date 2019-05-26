@@ -1,3 +1,12 @@
+## Leads
+
+* Graduation rates: compare last 20 years of cohorts (up to 2011) between sexes/races/ethnicities with peer institutions. See [IPEDS](https://nces.ed.gov/ipeds/use-the-data). [NCAA](http://www.ncaa.org/about/resources/research/shared-ncaa-research-data) has no student-athlete-only data, but the student body data includes the entire student body, not just students on federal financial aid.
+* Phi betta kappa stats
+* "It's not just you: expensive stores/companies popping up all over the place" (NYC Planning Labs)
+* Research productivity (ask Raag)
+
+## Sources
+
 Most of the data you'll find is from external sources like the federal and state government.
 
 * NSF: [Academic institution profiles](https://ncsesdata.nsf.gov/profiles/), [**Survey of Earned Doctorates**](https://www.nsf.gov/statistics/srvydoctorates/) sex disparities (see SED's [tabulation engine](https://ncses.norc.org/NSFTabEngine/#WELCOME)), interesting outliers and growth patterns in [federally funded R&D expenditures](https://ncsesdata.nsf.gov/profiles/site?method=report&fice=2707&id=h3)
