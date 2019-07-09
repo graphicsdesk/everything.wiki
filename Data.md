@@ -4,6 +4,7 @@
 * Phi betta kappa stats
 * "It's not just you: expensive stores/companies popping up all over the place" (NYC Planning Labs)
 * Research productivity (ask Raag)
+* https://www.nber.org/papers/w23019
 
 ## Sources
 
