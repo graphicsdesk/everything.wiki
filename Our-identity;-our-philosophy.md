@@ -13,3 +13,5 @@ A high degree of social privilege is embedded in the public sector data we're lo
 ## Must-see's
 
 * [Alberto Cairo at Tapestry 2014](https://www.youtube.com/watch?v=yro4Sq5A2l4)
+
+https://medium.com/@ben_fry/the-four-cs-of-data-design-6eadd69b05da
