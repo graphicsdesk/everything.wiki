@@ -17,3 +17,5 @@ A high degree of social privilege is embedded in the public sector data we're lo
 https://medium.com/@ben_fry/the-four-cs-of-data-design-6eadd69b05da
 
 http://www.thefunctionalart.com/2019/07/aesthetics-as-ethics-jaime-serras.html
+
+http://giorgialupi.com/data-humanism-my-manifesto-for-a-new-data-wold
