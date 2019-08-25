@@ -23,3 +23,5 @@ Most of the data you'll find is from external sources like the federal and state
 * Check out Association of American Medical Colleges
 
 * Check out https://ncsesdata.nsf.gov/webcaspar/
+
+* FEC filings, merged with Columbia Directory to get occupation and department
