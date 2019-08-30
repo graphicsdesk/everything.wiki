@@ -5,8 +5,8 @@
 * "It's not just you: expensive stores/companies popping up all over the place" (NYC Planning Labs)
 * Research productivity (ask Raag)
 * https://www.nber.org/papers/w23019
-* Course registration
-* Center for Career Education
+* Course registration, both Columbia and Barnard
+* Center for Career Education, both Columbia and Barnard
 * Faculty housing
 * [Staff (and faculty) aging](https://www.cupahr.org/wp-content/uploads/CUPA-HR-Brief-Aging-Workforce.pdf?cid=db&source=ams&sourceId=4973082)
 * [Citations](https://data.mendeley.com/datasets/btchxktzyw/1). See [this story](https://www.nature.com/articles/d41586-019-02479-7). Code to regenerate is available.
