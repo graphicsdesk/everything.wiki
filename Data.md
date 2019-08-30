@@ -10,6 +10,7 @@
 * Faculty housing
 * [Staff (and faculty) aging](https://www.cupahr.org/wp-content/uploads/CUPA-HR-Brief-Aging-Workforce.pdf?cid=db&source=ams&sourceId=4973082)
 * [Citations](https://data.mendeley.com/datasets/btchxktzyw/1). See [this story](https://www.nature.com/articles/d41586-019-02479-7). Code to regenerate is available.
+  * "In 2017, a study showed that scientists in Italy began citing themselves more heavily after a controversial 2010 policy was introduced that required academics to meet productivity thresholds to be eligible for promotion."
 
 ## Sources
 
