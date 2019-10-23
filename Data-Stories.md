@@ -34,3 +34,5 @@ Most of the data you'll find is from external sources like the federal and state
 * FEC filings, merged with Columbia Directory to get occupation and department
 
 * https://movement.uber.com/?lang=en-US
+
+* NIH biomedical citations: https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000385
