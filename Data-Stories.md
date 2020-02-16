@@ -1,5 +1,6 @@
-## Leads
+1. ## Leads
 
+* https://data.nysed.gov/highered-swd.php?year=2019&instid=800000047082
 * Graduation rates: compare last 20 years of cohorts (up to 2011) between sexes/races/ethnicities with peer institutions. See [IPEDS](https://nces.ed.gov/ipeds/use-the-data). [NCAA](http://www.ncaa.org/about/resources/research/shared-ncaa-research-data) has no student-athlete-only data, but the student body data includes the entire student body, not just students on federal financial aid.
 * Phi betta kappa stats
 * "It's not just you: expensive stores/companies popping up all over the place" (NYC Planning Labs)
