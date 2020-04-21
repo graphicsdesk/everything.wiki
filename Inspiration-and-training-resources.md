@@ -1,3 +1,7 @@
+## Notes
+
+Before you go to your terminal, talk to actual people. You won't know what you're looking for or how to interpret most of your results otherwise.
+
 ## Guides
 
 [Git (FreeCodeCamp)](https://guide.freecodecamp.org/git)
