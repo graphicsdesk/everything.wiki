@@ -11,3 +11,5 @@ https://educationdata.urban.org/documentation/
 https://github.com/NYCDOB?tab=repositories
 
 https://ogurantz.github.io/website/Gurantz_covid_fafsa.pdf
+
+https://qri.cloud/nyc-transit-data/turnstile_daily_counts_2020
